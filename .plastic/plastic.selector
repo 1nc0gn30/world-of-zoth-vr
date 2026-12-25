@@ -1,0 +1,4 @@
+repository "world of zoth/world of zoth@2475956680888@cloud"
+  path "/"
+    br "/main"
+    co "/main"
